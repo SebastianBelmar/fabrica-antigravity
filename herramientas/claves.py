@@ -1,8 +1,7 @@
 """Las claves de la fábrica: de dónde sale cada una, sin enseñarla nunca.
 
 Por este orden: la variable de entorno; `claves.env` en la raíz de la fábrica (lo que rellenará el panel en la VPS; fuera del
-control de versiones); y, en el PC del dueño, `C:\\IA\\secrets\\.env` y
-`~/.config/vastai/vast_api_key` (vast.ai).
+control de versiones); y `~/.config/vastai/vast_api_key` (vast.ai).
 
     from claves import clave
     clave("ELEVENLABS_API_KEY")      # la devuelve o lanza FaltaClave con dónde ponerla
@@ -16,7 +15,7 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
-FICHEROS = [RAIZ / "claves.env"] + ([Path(r"C:\IA\secrets\.env")] if os.name == "nt" else [])  # el segundo, solo en el PC del dueño
+FICHEROS = [RAIZ / "claves.env"]
 VAST = Path.home() / ".config" / "vastai" / "vast_api_key"
 TODAS = ("ELEVENLABS_API_KEY", "VAST_API_KEY")
 

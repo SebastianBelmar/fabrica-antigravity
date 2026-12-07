@@ -27,7 +27,7 @@ Este proyecto está configurado para operar tanto desde **Antigravity** como des
 - **Lo que se afirma es verdad** y tiene fuente comprobada en `investigacion.md`.
 - **Las claves no se leen ni se enseñan**: nunca abrir `claves.env`; las herramientas las leen solas mediante `herramientas/claves.py`.
 - **Lo que cuesta dinero se usa con cabeza y se apunta**: llamadas/caracteres de voz (`voz.py`), créditos de `sonido_ia.py` (siempre `--calcular` / `--simular` antes de `--gastar`, reutilizando `sonidos_ia/`), y máquinas si se usa `--vast` (`python herramientas/manos.py limpiar`).
-- **En Windows el intérprete es `python`** (nunca `python3`), y las órdenes se ejecutan desde la raíz de la fábrica (`C:\proyectos\fabrica-antigravity`).
+- **En Windows el intérprete es `python`** (nunca `python3`), y las órdenes se ejecutan desde la raíz de la fábrica (la carpeta donde clonaste el repositorio).
 - **Ningún vídeo llega a 60 s** (tope de `59.5` s en `encargo.json`), garantizado por `voz.py`, `mezcla.py` y `hoja.py qa`.
 - **La atribución de música/efectos** de `sonidos/` va en `renders/descripcion.txt`, nunca dentro del vídeo.
 

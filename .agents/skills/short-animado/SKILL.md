@@ -5,7 +5,7 @@ description: Procedimiento completo de la fábrica de shorts para producir o con
 
 # Hacer un short animado (Antigravity)
 
-Trabajas desde la raíz de la fábrica (`C:\proyectos\fabrica-antigravity`). `V` es la carpeta de tu vídeo: `videos/<nombre>/`. Decides con criterio autónomo usando esta skill y `formato/BIBLIA.md`, y dejas cada decisión y avance escritos en `V/ESTADO.md`.
+Trabajas desde la raíz de la fábrica (la carpeta donde clonaste el repositorio). `V` es la carpeta de tu vídeo: `videos/<nombre>/`. Decides con criterio autónomo usando esta skill y `formato/BIBLIA.md`, y dejas cada decisión y avance escritos en `V/ESTADO.md`.
 
 ## Paso 0 · Retomar contexto sin desperdiciar tokens
 

@@ -38,3 +38,8 @@ motor/demo/renders/
 motor/demo/fotos/
 motor/demo/fotos-sin-gpu/
 sonidos_ia/
+
+# ninguna clave: cualquier .env fuera; solo el ejemplo se sube
+*.env
+.env*
+!claves.env.example
