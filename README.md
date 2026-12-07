@@ -21,8 +21,14 @@ trae vídeos, renders, claves ni datos de nadie: los creas tú.
 | **Git** | clonar el repositorio | `winget install Git.Git` |
 | **Clave de ElevenLabs** | voz, y música/efectos IA | [elevenlabs.io](https://elevenlabs.io) → Developers → API keys |
 | Una IA de código (Antigravity, Claude Code…) | es el "director" de cada vídeo | la que prefieras |
-| GPU NVIDIA *(recomendado)* | el render es WebGL: con GPU va rápido; sin ella funciona más lento | opcional |
+| Una GPU *(recomendado, no obligatorio)* | el render es WebGL y corre **en tu propio PC**: con GPU un short tarda minutos; sin GPU, Chrome pinta por software en el procesador (mucho más lento, ver abajo) | opcional |
 | `numpy` *(opcional)* | control extra de fotogramas sueltos | `pip install numpy` |
+
+**¿Y sin GPU?** El render local no exige NVIDIA ni tarjeta dedicada. Sin tarjeta, Chrome usa SwiftShader (WebGL en el
+procesador) y el motor baja solo la calidad. Es unas 100 veces más lento por fotograma (medido: 2 s frente a 20 ms), así que un
+short de 58 s puede tardar del orden de una hora, y `manos.py` corta el render final a los 40 minutos (`limite` en
+`render_local`, súbelo si lo necesitas). El render completo por software no está probado; el proyecto solo se probó en
+Windows 11 con una RTX 3060 Ti. Alquilar GPU en vast.ai (`--vast`) es opcional.
 
 Cierra y vuelve a abrir la terminal tras instalar para que `python`, `node` y `ffmpeg` queden en el PATH. Compruébalo:
 
